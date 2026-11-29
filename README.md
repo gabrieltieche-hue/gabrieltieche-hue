@@ -1,4 +1,4 @@
-# Gabriel
+# Moi :
 
 Je conçois et développe des applications qui transforment des idées en produits concrets.
 
