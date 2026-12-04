@@ -1,40 +1,32 @@
-# Moi :
+# Gabriel Tièche
 
-Je conçois et développe des applications qui transforment des idées en produits concrets.
-
-Mes projets explorent plusieurs domaines : intelligence artificielle, automatisation, analyse de données, simulation financière et développement d'applications.
-
-J'accorde autant d'importance à la qualité du résultat qu'à sa conception : architecture, fiabilité, performances et expérience utilisateur.
-
-Mon objectif : créer des outils utiles, performants et bien conçus
+Je conçois et développe des applications web et outils **local-first** : simulation financière, création vidéo assistée par IA, traitement audio et explorateurs de données.
 
 ---
 
-## Projets
+## Projets principaux
 
-| Projet | Ce que c'est | Stack |
+| Projet | Ce que c'est | Stack | Lien |
+|---|---|---|---|
+| **Snowball Pro** | Simulateur patrimonial français 100 % local : 100 ans de marchés réels, fiscalité 2026 (CTO / PEA / AV / PER), Monte Carlo et stress-tests de rente. | React 19, TypeScript, Vite, Tailwind | [App live](https://snowball-pro.vercel.app) · [Code](https://github.com/gabrieltieche-hue/snowball-pro) |
+| **Video Agent Studio** | Moteur serveur vidéo headless piloté à distance par ChatGPT / Claude via **MCP & OpenAPI** (FFmpeg, whisper.cpp, Playwright, timeline 9:16). | Express, TypeScript, FFmpeg, Playwright | [Code](https://github.com/gabrieltieche-hue/Studio-Video) |
+| **Studio Video Web** | Application web autonome de création de Shorts IA, clipping vidéo intelligent, TTS et publication sociale. | React, Express, FFmpeg, Gemini | [Code](https://github.com/gabrieltieche-hue/Studio-Video-final-ultime) |
+
+---
+
+## Autres projets actifs
+
+| Projet | Description | Stack |
 |---|---|---|
-| **[Snowball Pro](https://github.com/gabrieltieche-hue/snowball-pro)** | Simulateur patrimonial français : 100 ans de marchés réels, fiscalité CTO / PEA / AV / PER, Monte Carlo et analyse de rente. 100 % local. | React 19, Vite, TypeScript, Recharts |
-| **[Video Agent Studio](https://github.com/gabrieltieche-hue/Studio-Video)** | Studio de montage vidéo piloté par IA : timeline multi-pistes, split-screen 9:16, Whisper, FFmpeg, MCP. | React, Express, FFmpeg, Playwright |
 | **[Écoute](https://github.com/gabrieltieche-hue/ecoute)** | Lecteur de podcasts en anglais : catalogue curaté, sous-titres natifs, reprise d'écoute, PWA. | React, Vite, PWA |
-| **[Vitrail](https://github.com/gabrieltieche-hue/vitrail)** | Lecteur de musique familial : paroles synchronisées, file partagée sur le réseau local, thème verre et lumière. | React, Vite, PWA |
-| **[Pronote+](https://github.com/gabrieltieche-hue/pronote-plus)** | Interface moderne pour Pronote : notes, moyennes, emploi du temps, devoirs et messagerie. | React, Express, Pawnote |
+| **[Vitrail](https://github.com/gabrieltieche-hue/vitrail)** | Lecteur de musique familial : paroles synchronisées, file partagée sur réseau local, UI verre et lumière. | React, Vite, PWA |
+| **[Midee Piano](https://github.com/gabrieltieche-hue/Piano-App)** | Apprentissage du piano dans le navigateur avec détection micro temps réel (88 touches, 100 % local). | React, Web Audio, Vite |
+| **[Pronote+](https://github.com/gabrieltieche-hue/pronote-plus)** | Interface moderne locale pour Pronote : notes, moyennes, emploi du temps et devoirs via Pawnote. | React, Express, Pawnote |
+| **[StudioFiche](https://github.com/gabrieltieche-hue/StudioFiche)** | Générateur de fiches de révision imprimables (14 × 19 cm) à partir de cours PDF. | React, Express, Gemini |
+| **[DVF Cadastre](https://github.com/gabrieltieche-hue/DVF-CASASTRE-)** | Exploration des transactions immobilières DVF par rayon géographique, typologie et surface. | React, Express, TypeScript |
 
-## Principes
+---
 
-Utilité : privilégier les projets qui répondent à de vrais besoins.
+## Stack technique
 
-Simplicité : concevoir des architectures claires et éviter les dépendances inutiles.
-
-Transparence : documenter les méthodes, les sources et les limites.
-
-Local-first : privilégier les traitements locaux lorsque c'est possible.
-
-Qualité : accorder une importance particulière à la fiabilité, aux tests et aux performances.
-
-## Stack
-
-TypeScript · JavaScript · Python · React · Node.js · Vite · Tailwind CSS · Three.js · LLM · MCP · Whisper · FFmpeg · Playwright · Git · Docker · Vercel
-
-Les dépôts publics sont documentés au cas par cas. Pour toute question sur un
-projet, ouvrir une issue dans le dépôt concerné.
+`TypeScript` · `React` · `Node.js` · `Express` · `Vite` · `Tailwind CSS` · `FFmpeg` · `Playwright` · `whisper.cpp` · `MCP` · `Docker` · `Vercel`
