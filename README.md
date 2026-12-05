@@ -10,7 +10,7 @@ Je conçois et développe des applications web et outils **local-first** : simul
 |---|---|---|---|
 | **Snowball Pro** | Simulateur patrimonial français 100 % local : 100 ans de marchés réels, fiscalité 2026 (CTO / PEA / AV / PER), Monte Carlo et stress-tests de rente. | React 19, TypeScript, Vite, Tailwind | [App live](https://snowball-pro.vercel.app) · [Code](https://github.com/gabrieltieche-hue/snowball-pro) |
 | **Video Agent Studio** | Moteur serveur vidéo headless piloté à distance par ChatGPT / Claude via **MCP & OpenAPI** (FFmpeg, whisper.cpp, Playwright, timeline 9:16). | Express, TypeScript, FFmpeg, Playwright | [Code](https://github.com/gabrieltieche-hue/Studio-Video) |
-| **Studio Video Web** | Application web autonome de création de Shorts IA, clipping vidéo intelligent, TTS et publication sociale. | React, Express, FFmpeg, Gemini | [Code](https://github.com/gabrieltieche-hue/Studio-Video-final-ultime) |
+| **Studio Video Web** | Application web autonome de création de Shorts IA, clipping vidéo intelligent, TTS et publication sociale. | React, Express, FFmpeg, Gemini | [Code](https://github.com/gabrieltieche-hue/studio-video-web) |
 
 ---
 
@@ -23,7 +23,7 @@ Je conçois et développe des applications web et outils **local-first** : simul
 | **[Midee Piano](https://github.com/gabrieltieche-hue/Piano-App)** | Apprentissage du piano dans le navigateur avec détection micro temps réel (88 touches, 100 % local). | React, Web Audio, Vite |
 | **[Pronote+](https://github.com/gabrieltieche-hue/pronote-plus)** | Interface moderne locale pour Pronote : notes, moyennes, emploi du temps et devoirs via Pawnote. | React, Express, Pawnote |
 | **[StudioFiche](https://github.com/gabrieltieche-hue/StudioFiche)** | Générateur de fiches de révision imprimables (14 × 19 cm) à partir de cours PDF. | React, Express, Gemini |
-| **[DVF Cadastre](https://github.com/gabrieltieche-hue/DVF-CASASTRE-)** | Exploration des transactions immobilières DVF par rayon géographique, typologie et surface. | React, Express, TypeScript |
+| **[DVF Cadastre](https://github.com/gabrieltieche-hue/dvf-cadastre)** | Exploration des transactions immobilières DVF par rayon géographique, typologie et surface. | React, Express, TypeScript |
 
 ---
 
