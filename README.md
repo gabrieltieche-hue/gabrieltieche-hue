@@ -1,4 +1,4 @@
-# Gabriel Tièche
+# Gabriel Tieche
 
 Je conçois et développe des applications web et outils **local-first** : simulation financière, création vidéo assistée par IA, traitement audio et explorateurs de données.
 
